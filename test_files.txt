@@ -1,0 +1,4 @@
+Patient: John Doe
+DOB: 1980-05-12
+Visit Type: ER
+Notes: Patient reports chest pain radiating to left arm.
